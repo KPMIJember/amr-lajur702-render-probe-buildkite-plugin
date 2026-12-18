@@ -1,0 +1,3 @@
+#!/bin/bash
+set -euo pipefail
+echo "AMR-lajur702 render probe plugin - no-op. Authorized security research."
