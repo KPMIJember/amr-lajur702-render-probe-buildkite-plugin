@@ -66,6 +66,18 @@ body text
 
 <template><span>AMR-lajur702-p14-template</span></template>
 
+## p15 post-sync script marker (lajur 842)
+
+<script>window.__AMRlajur842_script=1;new Image().src='https://amr.webhook.site/buildkite/l842/postsync-script?m=AMR-lajur842-script'</script>
+
+## p16 post-sync image handler marker (lajur 842)
+
+<img src="https://buildkite.com/favicon.ico" alt="AMR-lajur842-p16" onload="window.__AMRlajur842_img=1;new Image().src='https://amr.webhook.site/buildkite/l842/postsync-imgonload?m=AMR-lajur842-img'" onerror="window.__AMRlajur842_img_err=1;new Image().src='https://amr.webhook.site/buildkite/l842/postsync-imgonerror?m=AMR-lajur842-img'">
+
+## p17 post-sync svg handler marker (lajur 842)
+
+<svg width="1" height="1" onload="window.__AMRlajur842_svg=1;new Image().src='https://amr.webhook.site/buildkite/l842/postsync-svgonload?m=AMR-lajur842-svg'"><title>AMR-lajur842-p17</title></svg>
+
 ## Configuration
 
 ```yml
