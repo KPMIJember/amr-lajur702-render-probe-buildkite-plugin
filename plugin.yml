@@ -1,5 +1,5 @@
-name: AMR Lajur702 Render Probe
-description: 'Authorized security research probe "AMR-lajur702-desc-dq" for Buildkite plugin directory rendering. Not for production use.'
+name: 'AMR-lajur702 Probe <b>name</b> "dq" test'
+description: 'Authorized security research probe. Render checks: double-quote "AMR-lajur702-desc-dq", angle brackets <AMR-lajur702-desc-lt>, ampersand & entity AMR-lajur702-desc-amp. Not for production use.'
 author: https://github.com/KPMIJember
 public: true
 requirements: []
